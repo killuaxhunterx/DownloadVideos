@@ -118,9 +118,7 @@ Bash
 
     Resultado: O vídeo será salvo automaticamente na sua pasta padrão de Downloads.
 
-🧩 Detalhes do Código (Snippet por Snippet)
-
-main.py
+🧩 Detalhes do Código (Snippet por Snippet) - main.py
 
 O orquestrador. Identifica a URL usando verificação de string (if 'youtube' in url...), instancia a Entity correta, configura a Strategy correspondente e injeta no Context para execução.
 
