@@ -41,26 +41,26 @@ Utilizado para lidar com a lógica de download específica de cada plataforma se
 Para que o código funcione, organize seus arquivos na seguinte estrutura de pastas:
 Plaintext
 
-/projeto-downloader
-│
-├── main.py                     # Arquivo principal (Entry Point)
-├── components/
-│   └── Ffmpeg.py               # Wrapper para o ffmpeg-python
-├── model/
-│   ├── VideoEntity.py          # Dataclass para dados do vídeo
-│   └── ResolutionEntity.py     # Dataclass para dados de resolução
-├── service/
-│   └── ResolutionService.py    # Lógica para obter resoluções do YT
-└── strategies/
-    ├── context/
-    │   └── VideoContext.py     # Contexto do Strategy
-    ├── interfaces/
-    │   └── VideoInterface.py   # Classe Abstrata (ABC)
-    └── concrete/
-        ├── YoutubeVideoStrategy.py
-        ├── TiktokVideoStrategy.py
-        ├── TwitterVideoStrategy.py
-        └── InstagramVideoStrategy.py
+    /projeto-downloader
+    │
+    ├── main.py                     # Arquivo principal (Entry Point)
+    ├── components/
+    │   └── Ffmpeg.py               # Wrapper para o ffmpeg-python
+    ├── model/
+    │   ├── VideoEntity.py          # Dataclass para dados do vídeo
+    │   └── ResolutionEntity.py     # Dataclass para dados de resolução
+    ├── service/
+    │   └── ResolutionService.py    # Lógica para obter resoluções do YT
+    └── strategies/
+        ├── context/
+        │   └── VideoContext.py     # Contexto do Strategy
+        ├── interfaces/
+        │   └── VideoInterface.py   # Classe Abstrata (ABC)
+        └── concrete/
+            ├── YoutubeVideoStrategy.py
+            ├── TiktokVideoStrategy.py
+            ├── TwitterVideoStrategy.py
+            └── InstagramVideoStrategy.py
 
 🛠️ Pré-requisitos e Instalação
 
