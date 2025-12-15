@@ -8,13 +8,9 @@ class InstagramVideoStrategy(VideoInterface):
     def __init__(self, videoEntity: VideoEntity):
         super().__init__()
         self.videoEntity = videoEntity
-
-    def extract_id(self, url: str):
-        return url.split("/video/")[1].split("?")[0]
         
     def downloadVideo(self) -> None:
         ydl_opts = {
-        'cookiesfrombrowser': ('firefox',),
         'outtmpl': user_downloads_dir()+'/'+'%(title)s-%(id)s.%(ext)s',
         'format': 'bestvideo[ext=mp4]+bestaudio[ext=m4a]/best[ext=mp4]',
         'merge_output_format': 'mp4',

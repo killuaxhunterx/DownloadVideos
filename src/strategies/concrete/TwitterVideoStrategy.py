@@ -8,9 +8,6 @@ class TwitterVideoStrategy(VideoInterface):
     def __init__(self, videoEntity: VideoEntity):
         super().__init__()
         self.videoEntity = videoEntity
-
-    def extract_id(self, url: str):
-        return url.split("/video/")[1].split("?")[0]
         
     def downloadVideo(self) -> None:
         ydl_opts = {
